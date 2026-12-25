@@ -11,6 +11,7 @@
 - Added worked examples for listing rewrites, unsupported health claims, and fake-review requests.
 - Added a manual test coverage map for all ten acceptance scenarios.
 - Added a CLI-based installation guide with a direct GitHub skill-folder command.
+- Added a seven-day Xiaohongshu validation calendar focused on genuine buyer interest.
 - Added a faceless product demo script and digital-delivery package specification.\n- Researched current Xianyu and Xiaohongshu electronic-resource rules and documented launch gates.\n- Added competitor landscape, differentiation analysis, and a release-gate status tracker.
 - Expanded manual acceptance scenarios to ten.
 
