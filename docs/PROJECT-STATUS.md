@@ -6,7 +6,7 @@ Last updated: 2026-12-25
 
 ### Completed in repository
 - [x] Public GitHub repository exists.
-- [x] Installable Agent Skill is packaged in `bilingual-product-content/`.
+- [x] Installable Agent Skill is packaged in `bilingual-product-content/` with a CLI and manual installation guide.
 - [x] Skill folder name matches the `name` field in `SKILL.md`.
 - [x] Main instructions include launch, rewrite, title, FAQ, localization, video, and audit modes.
 - [x] Fact statuses distinguish SUPPLIED, MISSING, CONFLICTING, and EVIDENCE_REQUIRED.
@@ -15,7 +15,7 @@ Last updated: 2026-12-25
 - [x] Claim-risk matrix and QA checklist are included.
 - [x] Fictional bilingual examples and edge-case walkthroughs are included.
 - [x] Ten manual acceptance scenarios are included.
-- [x] GitHub Actions structural validation passed on commit `271043df272a62900addb37b8992d571217822dd` (run `51756071997`).
+- [x] GitHub Actions structural validation passed on commit `50d6aee4d9e0c3b323661387c8604eb1080a3906` (run `51756352458`), including Markdown formatting and fact-status checks.
 - [x] Chinese landing page, faceless demo script, and unpublished Xianyu / Xiaohongshu drafts are prepared.
 - [x] Customer package inventory and digital-delivery requirements are specified.
 - [x] Marketplace policy research and commercial edition roadmap are documented.
