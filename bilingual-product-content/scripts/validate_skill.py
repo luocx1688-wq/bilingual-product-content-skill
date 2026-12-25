@@ -78,6 +78,14 @@ if not errors:
     if len(cases) < 10:
         fail(f"Expected at least 10 manual test cases, found {len(cases)}")
 
+    sample = ROOT / "examples" / "sample-product.md"
+    if sample.is_file() and "| VERIFIED |" in sample.read_text(encoding="utf-8"):
+        fail("Sample fact ledger uses stale VERIFIED status; use SUPPLIED")
+
+    for markdown_file in ROOT.rglob("*.md"):
+        if "\\n" in markdown_file.read_text(encoding="utf-8"):
+            fail(f"Literal escaped newline found in Markdown file: {markdown_file.relative_to(ROOT)}")
+
 if errors:
     print("Skill validation failed:")
     for error in errors:
