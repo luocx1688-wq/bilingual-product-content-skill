@@ -33,7 +33,7 @@ Turn seller-provided product facts into clear Chinese and English ecommerce cont
 3. It drafts the requested Chinese and English content.
 4. It checks the draft for unsupported claims and language mismatches.
 
-## What it will not do
+## What the product is\n\nThis is an Agent Skill instruction-and-reference package, not a standalone application. It requires an AI agent client that supports the open Agent Skills format. It does not include an AI model, API credits, live marketplace keyword data, or automatic listing publication.\n\n## What it will not do
 
 - Invent dimensions, materials, compatibility, or performance
 - Fabricate certifications, test reports, customer reviews, or sales numbers
