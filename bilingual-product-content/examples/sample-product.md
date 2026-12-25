@@ -19,10 +19,10 @@ This is fictional sample data for demonstrating the workflow. It is not a real p
 
 | Field | Status | Notes |
 |---|---|---|
-| Capacity | VERIFIED | 500 ml supplied |
-| Material | VERIFIED | Stainless steel supplied; grade unknown |
-| Color | VERIFIED | Blue supplied |
-| Package contents | VERIFIED | One bottle supplied |
+| Capacity | SUPPLIED | 500 ml supplied |
+| Material | SUPPLIED | Stainless steel supplied; grade unknown |
+| Color | SUPPLIED | Blue supplied |
+| Package contents | SUPPLIED | One bottle supplied |
 | Dimensions | MISSING | Do not invent |
 | Weight | MISSING | Do not invent |
 | Insulation | MISSING | Do not claim hot/cold retention |
