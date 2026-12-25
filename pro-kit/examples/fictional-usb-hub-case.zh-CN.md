@@ -37,3 +37,15 @@ SKU-B：银色
 | 高速传输 | NEEDS_EVIDENCE | 高 | 删除，待测试证据 |
 | 适配所有电脑 | NEEDS_EVIDENCE | 高 | 删除，待兼容清单 |
 | 附赠数据线 | MISSING | 中 | 不得写入 |
+
+
+## FAQ
+
+**问：这款集线器支持多少传输速率？**  
+答：目前没有提供速率测试或接口协议资料，暂时无法确认。请勿将“高速传输”写成已验证性能。
+
+**Q: Is the hub compatible with every computer?**  
+A: A verified compatibility list has not been supplied. Compatibility with all computers cannot be confirmed.
+
+**问：包装里有数据线和电源适配器吗？**  
+答：当前只确认包装含集线器 1 个，数据线和电源适配器是否包含尚未确认。
