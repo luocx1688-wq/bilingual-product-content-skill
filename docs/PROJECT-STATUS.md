@@ -52,3 +52,23 @@ Do not call the product “ready to sell” until:
 ## Current truthful description
 
 This is a structured, free, MIT-licensed Agent Skill prototype with a differentiated fact-first bilingual content workflow. It is not yet a runtime-tested or paid, production-ready product.
+
+
+## Additional operations assets (2026-12-25)
+- [x] Added `docs/operations/DIGITAL-PRODUCT-DELIVERY-SPEC.zh-CN.md`: paid/free product separation, delivery state machine, support escalation, privacy minimization, and release gates.
+- [x] Added `docs/operations/PLATFORM-RULES-CHECK-2026-12-25.zh-CN.md`: mainland Xiaohongshu and Xianyu public-rule findings plus account-level verification checklist.
+- [x] Added `marketing/CONTENT-TEST-PLAN-14D.zh-CN.md`: a 14-day organic content validation plan with observable metrics and no fabricated algorithm claims.
+
+## New platform findings to carry forward
+- Xiaohongshu's official category notice states that the 2026-01-16 category adjustment closed the listed "自用闲置转让" categories and adjusted digital-product-related categories. The ordinary idle-transfer category must not be treated as the default route for a self-created repeat-sale digital product.
+- Xiaohongshu has an official virtual-goods dispute rule, but that does not by itself establish that this specific Skill package is eligible for a particular personal-sale category or that the current account has access.
+- Secondary sources report a Xiaohongshu "个人售卖" feature, but eligibility, digital-category scope, fees, and native delivery must be verified inside the user's own mainland account before listing.
+- Xianyu's current published legal statement prohibits third-party automated access/operation without prior explicit written permission and necessary security/compliance assessment. No third-party automated account, listing, messaging, order, or after-sales operation is authorized by default.
+- The public MIT core must not be repackaged as exclusive paid content. A paid edition is not ready until genuinely additional assets exist and are tested.
+
+## Next account-dependent actions
+1. User completes registration and any required identity checks in the mainland apps.
+2. Inspect the actual account's feature access and seller eligibility without requesting passwords or verification codes.
+3. Confirm exact permitted category and delivery method before publishing.
+4. Complete and test the distinct paid extension package.
+5. Only then prepare the final listing and enable platform-permitted customer support/delivery options.
