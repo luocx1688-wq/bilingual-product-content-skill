@@ -61,6 +61,12 @@ if not errors:
         fail("Missing package README")
     if not (ROOT / "tests" / "test-cases.md").is_file():
         fail("Missing manual test cases")
+    if not (ROOT / "tests" / "test-coverage-map.md").is_file():
+        fail("Missing manual test coverage map")
+    if not (ROOT / "examples" / "launch-pack-example.md").is_file():
+        fail("Missing full launch-pack example")
+    if not (ROOT / "examples" / "variant-safe-batch-example.md").is_file():
+        fail("Missing variant-safe batch example")
 
     references = re.findall(r"`(references/[^\`]+)`", body)
     for relative in references:
