@@ -15,7 +15,7 @@ Last updated: 2026-12-25
 - [x] Claim-risk matrix and QA checklist are included.
 - [x] Fictional bilingual examples and edge-case walkthroughs are included.
 - [x] Ten manual acceptance scenarios are included.
-- [x] A dependency-free structural validator and GitHub Actions workflow are committed.\n- [x] A dependency-free structural validator and GitHub Actions workflow are committed.
+- [x] A dependency-free structural validator and GitHub Actions workflow are committed.
 - [x] Chinese landing page, faceless demo script, and unpublished Xianyu / Xiaohongshu drafts are prepared.
 - [x] Customer package inventory and digital-delivery requirements are specified.
 - [x] Marketplace policy research and commercial edition roadmap are documented.
@@ -23,7 +23,8 @@ Last updated: 2026-12-25
 
 ## Not yet completed
 
-- [ ] Confirm GitHub Actions is enabled and obtain a successful run of the structural validator (no workflow run is currently visible).\n- [ ] Install and test in at least one target Agent Skills client.
+- [ ] Confirm GitHub Actions is enabled and obtain a successful run of the structural validator (no workflow run is currently visible).
+- [ ] Install and test in at least one target Agent Skills client.
 - [ ] Execute all ten manual acceptance scenarios and save actual outputs.
 - [ ] Verify compatibility and installation instructions for each client we claim to support.
 - [ ] Produce a clean customer-facing delivery package. A separate file-generation service is currently unavailable; do not claim a custom ZIP has been produced.
