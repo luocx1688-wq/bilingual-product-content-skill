@@ -1,0 +1,29 @@
+name: Validate Pro Kit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pro-kit/**"
+      - ".github/workflows/validate-pro-kit.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "pro-kit/**"
+      - ".github/workflows/validate-pro-kit.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-pro-kit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Pro Kit manifest and documentation
+        run: python pro-kit/scripts/validate_pro_kit.py
