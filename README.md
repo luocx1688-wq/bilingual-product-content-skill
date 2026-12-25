@@ -33,10 +33,13 @@ This is an Agent Skill instruction package, not a standalone app; it does not in
 
 This repository uses the Agent Skills folder convention.
 
-1. Download or clone this repository.
-2. Copy the `bilingual-product-content/` folder into the skills directory supported by your AI agent.
-3. Keep the folder name exactly `bilingual-product-content`; `SKILL.md` must be directly inside it.
-4. Follow your agent's documentation to enable or invoke the skill.
+The easiest route is the `skills` CLI:
+
+```bash
+npx skills add https://github.com/luocx1688-wq/bilingual-product-content-skill/tree/main/bilingual-product-content
+```
+
+Or manually copy the `bilingual-product-content/` folder into your agent's skills directory. Keep the folder name exactly `bilingual-product-content`; `SKILL.md` must be directly inside it. See [`bilingual-product-content/references/installation-guide.md`](bilingual-product-content/references/installation-guide.md) for details.
 
 Installation paths differ by agent. Consult the documentation for the agent you use.
 
