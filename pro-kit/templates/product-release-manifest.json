@@ -1,0 +1,42 @@
+{
+  "product": "SkillFoundry Bilingual Product Content Skill - Pro Kit",
+  "edition": "pro",
+  "version": "0.1.0-draft",
+  "release_status": "development",
+  "release_date": null,
+  "base_skill_repository": "https://github.com/luocx1688-wq/bilingual-product-content-skill",
+  "included_paths": [
+    "pro-kit/README.zh-CN.md",
+    "pro-kit/workflows/01-product-intake-and-fact-lock.zh-CN.md",
+    "pro-kit/workflows/02-bilingual-listing-production.zh-CN.md",
+    "pro-kit/workflows/03-faq-and-support-knowledge-base.zh-CN.md",
+    "pro-kit/workflows/04-customer-onboarding-and-first-run.zh-CN.md",
+    "pro-kit/workflows/05-order-delivery-and-support-runbook.zh-CN.md",
+    "pro-kit/templates/seller-intake-form.zh-CN.md",
+    "pro-kit/templates/bulk-sku-import-template.csv",
+    "pro-kit/templates/faq-knowledge-base-template.csv",
+    "pro-kit/templates/bilingual-consistency-audit.zh-CN.md",
+    "pro-kit/templates/release-notes-template.zh-CN.md",
+    "pro-kit/templates/customer-quickstart.zh-CN.md",
+    "pro-kit/templates/product-page-copy-structure.zh-CN.md",
+    "pro-kit/templates/support-macro-library.zh-CN.md",
+    "pro-kit/prompt-library/01-listing-generation.prompt.md",
+    "pro-kit/prompt-library/02-bilingual-localization-audit.prompt.md",
+    "pro-kit/examples/fictional-usb-hub-case.zh-CN.md",
+    "pro-kit/qa/pro-kit-acceptance-tests.zh-CN.md",
+    "pro-kit/qa/manual-acceptance-run-sheet.zh-CN.md"
+  ],
+  "verification": {
+    "automated_structure_validation": "not_verified_for_this_release",
+    "target_client_installation": "NOT_RUN",
+    "manual_acceptance": "NOT_RUN",
+    "marketplace_category_eligibility": "NOT_VERIFIED",
+    "native_digital_delivery": "NOT_VERIFIED"
+  },
+  "notes": [
+    "Draft manifest only; it is not proof that a distributable archive exists.",
+    "The public MIT core is separate and must not be represented as exclusive paid content.",
+    "Do not sell or advertise compatibility until the target client is tested.",
+    "Update included_paths and verification fields before any release."
+  ]
+}
