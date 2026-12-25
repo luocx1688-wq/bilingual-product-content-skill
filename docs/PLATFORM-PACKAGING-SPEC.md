@@ -26,6 +26,7 @@ Included files:
 - `references/claim-risk-matrix.md`
 - `tests/test-cases.md`
 - `scripts/validate_skill.py`
+- `scripts/validate_skill.py`
 
 ## Customer-facing compatibility statement
 
