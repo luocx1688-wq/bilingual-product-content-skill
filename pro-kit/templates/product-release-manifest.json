@@ -28,7 +28,10 @@
     "pro-kit/legal/PRO-COMMERCIAL-USE-NOTES.zh-CN.md",
     "pro-kit/POLICIES/SUPPORT-AND-UPDATES.zh-CN.md",
     "pro-kit/POLICIES/PRODUCT-DATA-PRIVACY-GUIDE.zh-CN.md",
-    "pro-kit/templates/defect-and-feedback-report.zh-CN.md"
+    "pro-kit/templates/defect-and-feedback-report.zh-CN.md",
+    "pro-kit/examples/fictional-home-storage-case.zh-CN.md",
+    "pro-kit/examples/fictional-apparel-case.zh-CN.md",
+    "pro-kit/examples/fictional-electronics-accessory-case.zh-CN.md"
   ],
   "verification": {
     "automated_structure_validation": "not_verified_for_this_release",
@@ -43,6 +46,7 @@
     "Do not sell or advertise compatibility until the target client is tested.",
     "Update included_paths and verification fields before any release.",
     "Commercial-use notes and support policies are drafts and must be reviewed and completed before sale.",
-    "Buyer support contact and service commitments remain placeholders until a real support channel is configured."
+    "Buyer support contact and service commitments remain placeholders until a real support channel is configured.",
+    "Category demonstrations use fictional inputs only; they are training examples, not customer evidence or product claims."
   ]
 }
