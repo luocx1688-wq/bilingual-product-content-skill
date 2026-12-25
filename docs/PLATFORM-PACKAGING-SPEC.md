@@ -19,6 +19,7 @@ Included files:
 - `examples/prompt-library.md`
 - `examples/edge-case-walkthroughs.md`
 - `examples/variant-safe-batch-example.md`
+- `examples/rewrite-health-and-review-walkthroughs.md`
 - `references/product-intake-template.md`
 - `references/quality-checklist.md`
 - `references/category-playbooks.md`
