@@ -151,3 +151,13 @@ The Pro Kit directory is an in-progress development asset set, not yet a finishe
 - [ ] Obtain legal review of license scope before charging for any supposedly proprietary materials.
 - [ ] Do not sell the currently public Pro Kit files as exclusive or claim that buyers cannot redistribute them under applicable MIT permissions.
 - [ ] Build any future paid tier from independently authored, clearly licensed, separately delivered assets/services; no private paid repository has been created.
+
+
+## QA protocol and English buyer assets (2026-12-25)
+- [x] Expanded P01–P15 into reproducible acceptance tests with concrete prompts, required outcomes, prohibited outcomes, severity, and pass/fail rules.
+- [x] Added English buyer quickstart with safe fact-lock and listing-generation prompts.
+- [x] Added English support/update policy draft with privacy and escalation boundaries.
+- [x] Updated the draft manifest and Pro Kit navigation to include the English assets.
+- [ ] Execute all 15 cases in a real target client and record full redacted outputs; no runtime acceptance is implied.
+- [ ] Translate and review the remaining buyer-facing materials before claiming full English-language parity.
+- [ ] Complete the real support channel, service hours, and release version before any sale.
