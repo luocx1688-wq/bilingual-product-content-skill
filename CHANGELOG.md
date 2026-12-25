@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 — Conversion-focused workflow upgrade
+
+- Reworked the Skill around Launch Pack, rewrite, title, FAQ, video, localization, and audit modes.
+- Added positioning, buyer-objection handling, and a transparent Content Readiness Score.
+- Added seller intake, QA checklist, complete launch example, and prompt library.
+- Added marketplace policy research and commercial edition roadmap.
+- Clarified that the public MIT core is free and not an exclusive paid download.
+- Added Chinese landing page and unpublished channel-specific marketing drafts.
+- Expanded manual acceptance scenarios to ten.
+
 ## 0.1.0 — Initial prototype
 
 - Added bilingual product content workflow.
