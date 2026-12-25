@@ -9,7 +9,7 @@ This is the installable Agent Skill folder.
 3. Confirm that `SKILL.md` remains directly inside this folder.
 4. Follow your agent's documentation to enable or invoke the skill.
 
-The skill follows the open Agent Skills format. Compatibility and installation paths vary by agent, so test it in your target client before relying on it in production.
+The skill follows the open Agent Skills format. It is an instruction-and-reference package, not a standalone app. It does not include an AI model, API credits, marketplace account, live keyword data, or automatic listing publication. You need an AI agent client that supports Agent Skills. Compatibility and installation paths vary by agent, so test it in your target client before relying on it in production.
 
 ## Included
 
