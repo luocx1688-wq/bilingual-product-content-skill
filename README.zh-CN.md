@@ -35,8 +35,8 @@
 本仓库采用 Agent Skills 文件夹结构：
 
 1. 下载或克隆本仓库。
-2. 将 Skill 文件夹放入你使用的 AI Agent 支持的 skills 目录。
-3. 确认 Skill 文件夹根目录中存在 `SKILL.md`。
+2. 将 `bilingual-product-content/` 文件夹复制到你使用的 AI Agent 支持的 skills 目录。
+3. 文件夹名称必须保持为 `bilingual-product-content`，且 `SKILL.md` 必须直接位于该文件夹内。
 4. 按对应 AI Agent 的官方说明启用或调用 Skill。
 
 不同 Agent 的安装目录和启用方式可能不同，请以你使用的 Agent 文档为准。
