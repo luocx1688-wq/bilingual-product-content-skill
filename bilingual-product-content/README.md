@@ -14,7 +14,7 @@ The skill follows the open Agent Skills format. Compatibility and installation p
 ## Included
 
 - `SKILL.md` — main instructions
-- `references/` — intake template, category playbooks, claim-risk matrix, and QA checklist
+- `references/` — intake template, category playbooks, copy frameworks, claim-risk matrix, and QA checklist
 - `examples/` — sample products, full launch example, copy-ready prompts, and edge-case walkthroughs
 - `tests/` — ten manual acceptance scenarios
 - `LICENSE` — MIT license
