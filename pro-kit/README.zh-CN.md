@@ -81,3 +81,12 @@ python pro-kit/scripts/validate_pro_kit.py
 - [公开仓库许可边界与 Pro 商业化阻断项](legal/PUBLIC-REPOSITORY-LICENSE-BOUNDARY.zh-CN.md)：当前仓库根目录有 MIT License，公开的 Pro Kit 文件不可直接宣传为独家专有付费内容。
 - 目前的 Pro 商业使用说明是草案，不构成对既有 MIT 许可的撤销或限制。
 - 如需推出真正独立的付费版，必须先完成法律审查，并建立独立交付边界和原创增值内容。
+
+
+### English buyer materials
+- `templates/customer-quickstart.en-US.md` — English first-run guide and prompts.
+- `POLICIES/SUPPORT-AND-UPDATES.en-US.md` — English support/update policy draft; complete real support channel and service details before sale.
+
+### QA execution protocol
+- `qa/pro-kit-acceptance-tests.zh-CN.md` now includes reproducible P01–P15 prompts, required/forbidden behaviors, severity, and explicit pass/fail rules.
+- These are test instructions, not test results. The manual run sheet remains NOT RUN until target-client evidence is recorded.
