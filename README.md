@@ -1,58 +1,83 @@
 # Bilingual Product Content Skill
 
-An Agent Skill prototype for creating accurate Chinese and English ecommerce content from seller-provided product information.
+**From scattered product facts to a ready-to-review bilingual listing pack—with missing information and risky claims clearly flagged.**
 
-## What it does
+An Agent Skill prototype for ecommerce sellers who need more than literal translation. It turns seller-provided product information into structured Chinese and English product content, buyer FAQs, customer replies, faceless video scripts, and a claim audit.
 
-- Extracts product facts into a structured fact ledger
-- Flags missing, conflicting, and evidence-dependent claims
-- Drafts Chinese and English product titles and descriptions
-- Produces FAQs and customer support replies
-- Writes faceless short-form video scripts
-- Audits copy for unsupported or contradictory claims
+## Why use it?
 
-## What it does not do
+A weak listing can hide useful product details. An overconfident listing can invent specifications or claims. This Skill is designed to help with both problems:
 
-- Independently verify a product or supplier
-- Certify legal, regulatory, or marketplace compliance
-- Guarantee traffic, conversion, or sales
-- Invent missing specifications or documentation
+- **Save repeat work:** create a first draft of titles, selling points, descriptions, FAQs, replies, and video scripts from one product brief.
+- **Write for buyers:** connect documented features to practical use cases and common purchase questions.
+- **Localize naturally:** write Chinese and English for their readers, not as stiff line-by-line translations.
+- **Spot information gaps:** flag missing dimensions, compatibility, package contents, conflicting supplier details, and claims needing evidence.
+- **Keep claims aligned:** audit both languages for unsupported promises and mismatched specifications.
 
-## Installation
+## What it can produce
 
-This repository follows the Agent Skills folder convention.
+- Chinese and English product titles and listing copy
+- Product snapshots, positioning angles, and selling points
+- Specification tables based only on supplied facts
+- Buyer FAQs and customer support templates
+- Faceless short-video hooks, shot lists, captions, and voiceovers
+- Claim audits and a Content Readiness Score
+
+The score measures content completeness and quality. It is not a prediction of sales or conversion.
+
+## Trust boundaries
+
+This Skill does not independently verify products, suppliers, certificates, test reports, or marketplace policies. It does not guarantee traffic, rankings, conversion, sales, or legal compliance. Missing information is marked—not invented. Human review is required before publication.
+
+## Install
+
+This repository uses the Agent Skills folder convention.
 
 1. Download or clone this repository.
 2. Place the skill folder in the skills directory supported by your AI agent.
-3. Ensure the folder contains `SKILL.md`.
-4. Start a new task by asking the agent to use the Bilingual Product Content skill and provide the product information.
+3. Confirm that `SKILL.md` is at the root of the skill folder.
+4. Follow your agent's documentation to enable or invoke the skill.
 
-Exact installation paths vary by agent. Follow the documentation for the agent you use.
+Installation paths differ by agent. Consult the documentation for the agent you use.
 
-## Example requests
+## Try these prompts
 
-- “Create a Chinese and English listing from these product facts.”
-- “Give me five accurate product title options.”
-- “Write six FAQs without inventing specifications.”
-- “Create a 30-second faceless product video script.”
-- “Audit this listing for unsupported claims.”
+- “Build a Launch Pack from this product brief in Chinese and English.”
+- “Give me five distinct title angles using only the supplied facts.”
+- “Answer buyer objections about size and compatibility. Mark anything unknown.”
+- “Create three faceless video concepts and list the claims I need to verify.”
+- “Audit this listing for unsupported claims and Chinese-English inconsistencies.”
+- “Rewrite this listing to be clearer without adding any product facts.”
 
-## Repository structure
+## Repository contents
 
 ```text
 .
 ├── SKILL.md
 ├── README.md
+├── README.zh-CN.md
 ├── LICENSE
+├── CHANGELOG.md
+├── docs/
+│   ├── OFFER-AND-POSITIONING.md
+│   └── TEST-PLAN.md
 ├── examples/
-│   └── sample-product.md
+│   ├── sample-product.md
+│   └── launch-pack-example.md
+├── marketing/
+│   ├── landing-page-zh-CN.md
+│   ├── xianyu-listing-draft.md
+│   └── xiaohongshu-content-drafts.md
+├── references/
+│   ├── product-intake-template.md
+│   └── quality-checklist.md
 └── tests/
     └── test-cases.md
 ```
 
 ## Status
 
-Early prototype. The test cases are specification checks, not a claim of automated test execution or independent product validation.
+Early prototype. The repository includes manual acceptance criteria and a hands-on validation plan; these tests have not yet been executed in a target agent environment. Marketing drafts are unpublished and must be checked against current platform rules before use.
 
 ## License
 
