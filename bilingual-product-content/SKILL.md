@@ -1,6 +1,6 @@
 ---
 name: bilingual-product-content
-description: Build conversion-focused, fact-checked Chinese and English ecommerce launch kits from seller-provided product information, including marketplace titles, listing copy, FAQs, customer replies, short-video scripts, and claim audits. Never invent product facts, proof, reviews, or performance.
+description: Build conversion-focused, fact-checked Chinese and English ecommerce launch kits from seller-provided product information, including titles, listings, FAQs, customer replies, short-video scripts, and claim audits. Use when creating, localizing, rewriting, or auditing ecommerce product content. Never invent product facts, proof, reviews, or performance.
 license: MIT
 metadata:
   version: "0.2.0"
