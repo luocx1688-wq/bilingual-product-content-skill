@@ -125,3 +125,11 @@ The Pro Kit directory is an in-progress development asset set, not yet a finishe
 - [ ] Review and finalize Pro license wording against the actual seller, sales platform, and applicable law before taking payment.
 - [ ] Configure a real support channel and only advertise service hours/response targets that can be met.
 - [ ] Reconcile the manifest with the final deliverable format and run all acceptance tests; verification remains NOT RUN / NOT VERIFIED.
+
+
+## Category demonstration assets added (2026-12-25)
+- [x] Added a fictional home-storage case covering dimensions, material gaps, capacity, load, waterproofing, and care claims.
+- [x] Added a fictional apparel case separating size labels from garment measurements and blocking unsupported fit, comfort, and shrinkage claims.
+- [x] Added a fictional electronics-adapter case separating connector shape from data rate, charging, OTG, video, and compatibility claims.
+- [x] Updated the Pro Kit navigation and draft manifest to include all three examples.
+- [ ] Run these examples through the target model/client and compare actual outputs against the claim audits; no runtime test is implied by adding the documents.
