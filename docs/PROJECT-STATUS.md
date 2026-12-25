@@ -72,3 +72,18 @@ This is a structured, free, MIT-licensed Agent Skill prototype with a differenti
 3. Confirm exact permitted category and delivery method before publishing.
 4. Complete and test the distinct paid extension package.
 5. Only then prepare the final listing and enable platform-permitted customer support/delivery options.
+
+
+## Pro Kit build progress (2026-12-25)
+- [x] Added Pro Kit scope and separation from public MIT core.
+- [x] Added product intake and fact-lock workflow.
+- [x] Added bilingual listing production and localization audit workflow.
+- [x] Added FAQ/customer-support knowledge-base workflow.
+- [x] Added reusable listing-generation and bilingual-audit prompts.
+- [x] Added fictional USB hub walkthrough with fact ledger and claim audit.
+- [x] Added Pro Kit acceptance test matrix (15 scenarios).
+- [ ] Run the acceptance suite against the actual skill/runtime; all cases remain NOT RUN until executed.
+- [ ] Finish remaining templates, verify packaging and test install in target client.
+- [ ] Confirm marketplace category eligibility and permitted delivery before sale.
+
+The Pro Kit directory is an in-progress development asset set, not yet a finished paid deliverable. The public MIT core remains distinct and must not be represented as exclusive paid content.
