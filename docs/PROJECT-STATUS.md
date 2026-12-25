@@ -161,3 +161,11 @@ The Pro Kit directory is an in-progress development asset set, not yet a finishe
 - [ ] Execute all 15 cases in a real target client and record full redacted outputs; no runtime acceptance is implied.
 - [ ] Translate and review the remaining buyer-facing materials before claiming full English-language parity.
 - [ ] Complete the real support channel, service hours, and release version before any sale.
+
+
+## Latest repository QA automation results (2026-12-25)
+- [x] Pro Kit validator completed successfully on commit `19a3266f110f00562f2a5a47cb07b838d755fb89` (GitHub Actions run `51777895867`).
+- [x] Base Agent Skill structural validator completed successfully on the same commit (run `51777895805`).
+- [x] Manual run sheet now maps T01–T15 directly to the reproducible P01–P15 protocol and includes evidence, defect, and retest fields.
+- [ ] Runtime/manual tests remain NOT RUN. CI only verifies repository structure, references, and package checks; it does not exercise model behavior.
+- [ ] Target-client installation, platform category eligibility, and native digital delivery remain NOT VERIFIED.
