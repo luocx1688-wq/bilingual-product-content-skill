@@ -39,14 +39,17 @@ Organize product details around use cases and common purchase blockers—not jus
 
 ## Recommended initial offer
 
-Do not claim a proven market price or customer demand. Start with a free public prototype and collect feedback before choosing a paid price.
+The current public repository is MIT-licensed, so it should be treated as a free core/demo, not an exclusive paid download. Anyone may reuse, modify, redistribute, or sell copies under the MIT terms.
+
+Build a materially differentiated Pro edition or setup service before charging. Do not claim a proven market price or customer demand. The paid offer must pass the acceptance criteria in `docs/COMMERCIAL-EDITION-ROADMAP.md`.
 
 A future paid edition could add:
-- More category-specific output templates
-- Larger tested example library
+- Expanded prompt workflows for multiple product categories
+- Larger, tested example library
+- Batch SKU workflows and variant comparison templates
 - Platform-specific formatting packs after policy and character-limit verification
-- Batch workflows for multiple SKUs
-- More detailed QA and localization checklists
+- Reproducible test prompts and expected-output rubrics
+- Defined support and update periods
 
 Only advertise features that have actually been implemented and tested.
 
