@@ -15,8 +15,8 @@ Last updated: 2026-12-25
 - [x] Claim-risk matrix and QA checklist are included.
 - [x] Fictional bilingual examples and edge-case walkthroughs are included.
 - [x] Ten manual acceptance scenarios are included.
-- [x] GitHub Actions structural validation passed on commit `50d6aee4d9e0c3b323661387c8604eb1080a3906` (run `51756352458`), including Markdown formatting and fact-status checks.
-- [x] Chinese landing page, faceless demo script, and unpublished Xianyu / Xiaohongshu drafts are prepared.
+- [x] GitHub Actions structural validation passed on commit `c59e7aaae3b4cb46176ba411679bb3502fa84242` (run `51756699633`), including Markdown formatting, fact-status checks, and package references.
+- [x] Chinese landing page, faceless demo script, unpublished Xianyu / Xiaohongshu drafts, and a seven-day Xiaohongshu validation calendar are prepared.
 - [x] Customer package inventory and digital-delivery requirements are specified.
 - [x] Marketplace policy research and commercial edition roadmap are documented.
 - [x] Public MIT license is included in both repository root and installable skill folder.
