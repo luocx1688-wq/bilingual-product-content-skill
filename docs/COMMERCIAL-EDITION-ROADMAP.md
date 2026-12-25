@@ -4,7 +4,7 @@
 
 The public repository is MIT-licensed. Under that license, recipients may use, modify, redistribute, and sell copies. The public repository should therefore be treated as a free core and proof-of-work—not sold as an exclusive download.
 
-A paid edition must offer substantial additional value and clearly separate its license and deliverables from the public MIT core.
+A paid edition must offer substantial additional value and clearly separate its license and deliverables from the public MIT core. Generic AI listing generation is already widely available, so the paid version must prove its value through fact-ledger discipline, variant-safe content, bilingual claim parity, category playbooks, and repeatable pre-publication audits. See `docs/COMPETITIVE-LANDSCAPE.md`.
 
 ## Proposed product ladder
 
