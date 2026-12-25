@@ -16,7 +16,7 @@ The skill follows the open Agent Skills format. Compatibility and installation p
 - `SKILL.md` — main instructions
 - `references/` — intake template, category playbooks, copy frameworks, claim-risk matrix, and QA checklist
 - `examples/` — sample products, full launch example, copy-ready prompts, edge-case walkthroughs, and variant-safe batch example
-- `tests/` — ten manual acceptance scenarios
+- `tests/` — ten manual acceptance scenarios\n- `scripts/validate_skill.py` — dependency-free package structure validator
 - `LICENSE` — MIT license
 
 This is the free public core. It does not guarantee sales, rankings, conversions, platform approval, or legal compliance.
