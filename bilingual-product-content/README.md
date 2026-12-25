@@ -18,7 +18,7 @@ The skill follows the open Agent Skills format. It is an instruction-and-referen
 
 - `SKILL.md` — main instructions
 - `references/` — installation guide, intake template, category playbooks, copy frameworks, claim-risk matrix, and QA checklist
-- `examples/` — sample products, full launch example, copy-ready prompts, edge-case, rewrite, health-claim, and review walkthroughs, plus variant-safe batch example
+- `examples/` — sample products, full launch example, copy-ready prompts, scored title lab, edge-case, rewrite, health-claim, and review walkthroughs, plus variant-safe batch example
 - `tests/` — ten manual acceptance scenarios and their coverage map
 - `scripts/validate_skill.py` — dependency-free package structure validator
 - `LICENSE` — MIT license
