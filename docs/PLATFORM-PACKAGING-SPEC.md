@@ -26,6 +26,7 @@ Included files:
 - `references/copy-frameworks.md`
 - `references/claim-risk-matrix.md`
 - `tests/test-cases.md`
+- `tests/test-coverage-map.md`
 - `scripts/validate_skill.py`
 - `scripts/validate_skill.py`
 
