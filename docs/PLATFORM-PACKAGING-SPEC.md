@@ -16,6 +16,7 @@ Included files:
 - `LICENSE`
 - `examples/sample-product.md`
 - `examples/launch-pack-example.md`
+- `examples/title-lab-example.md`
 - `examples/prompt-library.md`
 - `examples/edge-case-walkthroughs.md`
 - `examples/variant-safe-batch-example.md`
