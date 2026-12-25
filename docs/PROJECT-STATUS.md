@@ -14,14 +14,14 @@ Last updated: 2026-12-25
 - [x] Copy frameworks and title scoring are included.
 - [x] Claim-risk matrix and QA checklist are included.
 - [x] Fictional bilingual examples and edge-case walkthroughs are included.
-- [x] Ten manual acceptance scenarios are included.
+- [x] Ten manual acceptance scenarios are included.\n- [x] A dependency-free structural validator and GitHub Actions workflow are committed.
 - [x] Chinese landing page and unpublished Xianyu / Xiaohongshu drafts are prepared.
 - [x] Marketplace policy research and commercial edition roadmap are documented.
 - [x] Public MIT license is included in both repository root and installable skill folder.
 
 ## Not yet completed
 
-- [ ] Install and test in at least one target Agent Skills client.
+- [ ] Confirm GitHub Actions is enabled and obtain a successful run of the structural validator (no workflow run is currently visible).\n- [ ] Install and test in at least one target Agent Skills client.
 - [ ] Execute all ten manual acceptance scenarios and save actual outputs.
 - [ ] Verify compatibility and installation instructions for each client we claim to support.
 - [ ] Produce a clean customer-facing delivery package. A separate file-generation service is currently unavailable; do not claim a custom ZIP has been produced.
