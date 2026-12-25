@@ -1,0 +1,3 @@
+intent_id,customer_question_zh,customer_question_en,approved_answer_zh,approved_answer_en,required_facts,source_or_policy,sku_scope,escalation_required,last_reviewed,owner,notes
+FAQ-001,商品尺寸是多少？,What are the product dimensions?,请以该 SKU 商品页已确认参数为准；当前资料未提供具体尺寸。,Please refer to the verified specifications for this SKU; exact dimensions have not been provided.,dimensions,卖家确认的 SKU 参数表,指定 SKU,TRUE,,,缺少参数时不得猜测
+FAQ-002,是否兼容我的设备？,Is it compatible with my device?,请提供设备型号，我们会依据已核验的兼容清单确认；未列明型号不作兼容承诺。,Please share your device model so we can check the verified compatibility list; unlisted models are not guaranteed.,compatibility,已核验兼容清单,指定 SKU,TRUE,,,需要人工核对未知型号
