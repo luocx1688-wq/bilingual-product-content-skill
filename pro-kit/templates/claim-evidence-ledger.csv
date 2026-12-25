@@ -1,0 +1,2 @@
+claim_id,sku_id,claim_text,claim_type,status,evidence_type,evidence_reference,source_owner,last_verified_at,risk_level,approved_wording,reviewer_notes
+CLM-001,SKU-001,"","material|size|performance|certification|compatibility|effect|origin|other","MISSING","","","","","high","",""
