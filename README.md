@@ -34,8 +34,8 @@ This Skill does not independently verify products, suppliers, certificates, test
 This repository uses the Agent Skills folder convention.
 
 1. Download or clone this repository.
-2. Place the skill folder in the skills directory supported by your AI agent.
-3. Confirm that `SKILL.md` is at the root of the skill folder.
+2. Copy the `bilingual-product-content/` folder into the skills directory supported by your AI agent.
+3. Keep the folder name exactly `bilingual-product-content`; `SKILL.md` must be directly inside it.
 4. Follow your agent's documentation to enable or invoke the skill.
 
 Installation paths differ by agent. Consult the documentation for the agent you use.
@@ -53,26 +53,19 @@ Installation paths differ by agent. Consult the documentation for the agent you 
 
 ```text
 .
-├── SKILL.md
+├── bilingual-product-content/
+│   ├── SKILL.md
+│   ├── README.md
+│   ├── LICENSE
+│   ├── examples/
+│   ├── references/
+│   └── tests/
+├── docs/
+├── marketing/
 ├── README.md
 ├── README.zh-CN.md
 ├── LICENSE
-├── CHANGELOG.md
-├── docs/
-│   ├── OFFER-AND-POSITIONING.md
-│   └── TEST-PLAN.md
-├── examples/
-│   ├── sample-product.md
-│   └── launch-pack-example.md
-├── marketing/
-│   ├── landing-page-zh-CN.md
-│   ├── xianyu-listing-draft.md
-│   └── xiaohongshu-content-drafts.md
-├── references/
-│   ├── product-intake-template.md
-│   └── quality-checklist.md
-└── tests/
-    └── test-cases.md
+└── CHANGELOG.md
 ```
 
 ## Status
