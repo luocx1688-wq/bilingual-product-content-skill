@@ -133,3 +133,11 @@ The Pro Kit directory is an in-progress development asset set, not yet a finishe
 - [x] Added a fictional electronics-adapter case separating connector shape from data rate, charging, OTG, video, and compatibility claims.
 - [x] Updated the Pro Kit navigation and draft manifest to include all three examples.
 - [ ] Run these examples through the target model/client and compare actual outputs against the claim audits; no runtime test is implied by adding the documents.
+
+
+## Pro Kit automated repository validation added (2026-12-25)
+- [x] Added `pro-kit/scripts/validate_pro_kit.py` to check manifest JSON and file references, required buyer assets, README relative links, fictional-example sections, and the 15-item QA/run-sheet identifiers.
+- [x] Added `.github/workflows/validate-pro-kit.yml` to run the validator on Pro Kit changes.
+- [x] Documented the local validation command and its limits in the Pro Kit README.
+- [ ] Confirm the GitHub Actions run triggered by this commit completes successfully; do not mark the validator as passed until the run is inspected.
+- [ ] This check is structural only; target-client runtime, manual QA, marketplace eligibility, and native delivery remain unverified.
