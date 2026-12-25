@@ -114,3 +114,14 @@ The Pro Kit directory is an in-progress development asset set, not yet a finishe
 - [ ] Resolve the packaging/release method and validate actual delivered files; manifest is not a ZIP/archive.
 - [ ] Clarify the Pro Kit license terms before charging; do not imply the public MIT core is exclusive.
 - [ ] Run actual target-client installation and manual QA; no test is marked PASS without evidence.
+
+
+## Buyer policy and privacy assets added (2026-12-25)
+- [x] Added Pro commercial-use notes distinguishing the public MIT base from separately scoped Pro materials; the notes are a draft, not legal advice.
+- [x] Added buyer support and update policy with explicit exclusions, severity guidance, and unfilled service-contact placeholders.
+- [x] Added product-data minimization and de-identification guide.
+- [x] Added a buyer defect/feedback report template with privacy checks.
+- [x] Updated the Pro Kit README navigation and draft release manifest to include these files.
+- [ ] Review and finalize Pro license wording against the actual seller, sales platform, and applicable law before taking payment.
+- [ ] Configure a real support channel and only advertise service hours/response targets that can be met.
+- [ ] Reconcile the manifest with the final deliverable format and run all acceptance tests; verification remains NOT RUN / NOT VERIFIED.
