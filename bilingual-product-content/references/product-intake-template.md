@@ -62,6 +62,26 @@ Paste current title, listing, FAQ, or ad copy here:
 
 ---
 
+
+## 8. Multi-SKU / variant table
+
+Use one row per exact SKU. Do not merge values across variants.
+
+| SKU / model | Color | Size | Dimensions | Weight | Capacity | Material | Compatibility | Package contents | Price |
+|---|---|---|---|---|---|---|---|---|---|
+| SKU-A |  |  |  |  |  |  |  |  |  |
+| SKU-B |  |  |  |  |  |  |  |  |  |
+| SKU-C |  |  |  |  |  |  |  |  |  |
+
+Shared facts that apply to every variant:
+- Shared features:
+- Shared warnings:
+- Shared care instructions:
+- Shared package items:
+- Facts that do NOT apply to every variant:
+
+Before generating a batch listing, confirm that each row maps to the correct SKU and that no blank field should be inferred from another variant.
+
 ## Minimum viable input
 
 If time is short, provide just:
