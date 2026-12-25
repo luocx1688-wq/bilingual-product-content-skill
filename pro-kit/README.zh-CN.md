@@ -64,3 +64,14 @@
 - [电子配件：USB-C 转 USB-A 转接头](examples/fictional-electronics-accessory-case.zh-CN.md)
 
 这些案例全部使用虚构输入，重点演示品类特有的缺失字段、风险主张和发布前补证要求；不可作为真实客户案例或真实商品参数。
+
+
+## 本地结构检查（维护者工具）
+
+仓库根目录执行：
+
+```bash
+python pro-kit/scripts/validate_pro_kit.py
+```
+
+该脚本检查版本清单 JSON、清单文件是否存在、README 相对链接、虚构案例必备章节和 15 项 QA 编号。它只做仓库结构检查，不会运行目标模型/客户端，也不能证明平台类目或数字交付资格。GitHub Actions 会在 Pro Kit 相关变更时自动运行同一检查。
