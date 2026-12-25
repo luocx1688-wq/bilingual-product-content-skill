@@ -27,7 +27,7 @@
 
 ### 提示词、案例与质量保证
 - `prompt-library/`：可复用任务提示词
-- `examples/`：使用虚构数据的完整演示
+- `examples/`：使用虚构数据的完整演示，包括 USB 配件、家居收纳、服饰和电子转接配件
 - `qa/pro-kit-acceptance-tests.zh-CN.md`：15 项验收场景
 - `qa/manual-acceptance-run-sheet.zh-CN.md`：人工测试记录表
 - `templates/product-release-manifest.json`：当前版本清单草案
@@ -56,3 +56,11 @@
 - [缺陷与产品反馈报告模板](templates/defect-and-feedback-report.zh-CN.md)：用于提交可复现、已脱敏的问题。
 
 以上政策文件仍是销售前草案。正式销售前必须复核授权文本、补全真实支持入口，并确认销售页面与实际服务一致。
+
+
+### 品类演示案例
+- [家居收纳：可折叠布艺收纳箱](examples/fictional-home-storage-case.zh-CN.md)
+- [服饰：基础款圆领短袖 T 恤](examples/fictional-apparel-case.zh-CN.md)
+- [电子配件：USB-C 转 USB-A 转接头](examples/fictional-electronics-accessory-case.zh-CN.md)
+
+这些案例全部使用虚构输入，重点演示品类特有的缺失字段、风险主张和发布前补证要求；不可作为真实客户案例或真实商品参数。
