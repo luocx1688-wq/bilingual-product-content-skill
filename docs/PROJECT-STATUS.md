@@ -14,8 +14,10 @@ Last updated: 2026-12-25
 - [x] Copy frameworks and title scoring are included.
 - [x] Claim-risk matrix and QA checklist are included.
 - [x] Fictional bilingual examples and edge-case walkthroughs are included.
-- [x] Ten manual acceptance scenarios are included.\n- [x] A dependency-free structural validator and GitHub Actions workflow are committed.
-- [x] Chinese landing page and unpublished Xianyu / Xiaohongshu drafts are prepared.
+- [x] Ten manual acceptance scenarios are included.
+- [x] A dependency-free structural validator and GitHub Actions workflow are committed.\n- [x] A dependency-free structural validator and GitHub Actions workflow are committed.
+- [x] Chinese landing page, faceless demo script, and unpublished Xianyu / Xiaohongshu drafts are prepared.
+- [x] Customer package inventory and digital-delivery requirements are specified.
 - [x] Marketplace policy research and commercial edition roadmap are documented.
 - [x] Public MIT license is included in both repository root and installable skill folder.
 
