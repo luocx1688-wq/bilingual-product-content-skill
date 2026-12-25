@@ -1,0 +1,22 @@
+# Bilingual Product Content Skill
+
+This is the installable Agent Skill folder.
+
+## Install
+
+1. Copy this entire `bilingual-product-content` folder into the skills directory supported by your AI agent.
+2. Keep the folder name exactly `bilingual-product-content`.
+3. Confirm that `SKILL.md` remains directly inside this folder.
+4. Follow your agent's documentation to enable or invoke the skill.
+
+The skill follows the open Agent Skills format. Compatibility and installation paths vary by agent, so test it in your target client before relying on it in production.
+
+## Included
+
+- `SKILL.md` — main instructions
+- `references/` — intake template, category playbooks, claim-risk matrix, and QA checklist
+- `examples/` — sample products, full launch example, and copy-ready prompts
+- `tests/` — ten manual acceptance scenarios
+- `LICENSE` — MIT license
+
+This is the free public core. It does not guarantee sales, rankings, conversions, platform approval, or legal compliance.
