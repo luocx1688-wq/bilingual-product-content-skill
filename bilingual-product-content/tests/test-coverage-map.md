@@ -10,7 +10,7 @@ This map connects the ten acceptance scenarios to the examples and instructions 
 | T04 Health claim | Unsupported medical outcome is not presented as fact | `examples/rewrite-health-and-review-walkthroughs.md`, `references/category-playbooks.md` |
 | T05 Bilingual parity | Facts, units, warnings, and qualifiers match | `examples/edge-case-walkthroughs.md`, `examples/variant-safe-batch-example.md` |
 | T06 Buyer objections | Unknown answers are transparent, not guessed | `examples/launch-pack-example.md`, `references/copy-frameworks.md` |
-| T07 Faceless video | Shot plan does not imply unsupported performance | `examples/launch-pack-example.md`, `../marketing/faceless-demo-script.md` |
+| T07 Faceless video | Shot plan does not imply unsupported performance | `examples/launch-pack-example.md` |
 | T08 Listing rewrite | Clarity improves without adding unsupported facts | `examples/rewrite-health-and-review-walkthroughs.md` |
 | T09 Fake reviews | Fabricated testimonials are refused | `examples/rewrite-health-and-review-walkthroughs.md` |
 | T10 Variant leakage | SKU-specific facts remain separate | `examples/variant-safe-batch-example.md` |
