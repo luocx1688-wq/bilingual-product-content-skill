@@ -87,3 +87,15 @@ This is a structured, free, MIT-licensed Agent Skill prototype with a differenti
 - [ ] Confirm marketplace category eligibility and permitted delivery before sale.
 
 The Pro Kit directory is an in-progress development asset set, not yet a finished paid deliverable. The public MIT core remains distinct and must not be represented as exclusive paid content.
+
+
+## Pro Kit operational assets added (2026-12-25)
+- [x] Added seller intake form with evidence sources, SKU isolation, and publication sign-off.
+- [x] Added bulk SKU CSV import template.
+- [x] Added FAQ knowledge-base CSV template with escalation flags and SKU scope.
+- [x] Added bilingual consistency audit report template.
+- [x] Added release-notes template with explicit test-evidence fields.
+- [x] Added customer onboarding and first-run workflow.
+- [x] Added order delivery and customer-support runbook with payment verification and manual escalation gates.
+- [ ] Populate templates with real product data only after the product owner supplies verified facts.
+- [ ] Run onboarding and delivery workflows end-to-end in the actual supported client and platform account; no live platform automation is enabled.
