@@ -99,3 +99,18 @@ The Pro Kit directory is an in-progress development asset set, not yet a finishe
 - [x] Added order delivery and customer-support runbook with payment verification and manual escalation gates.
 - [ ] Populate templates with real product data only after the product owner supplies verified facts.
 - [ ] Run onboarding and delivery workflows end-to-end in the actual supported client and platform account; no live platform automation is enabled.
+
+
+## Buyer-facing Pro Kit assets added
+- [x] Added customer quickstart with two safe first-run task prompts and acceptance criteria.
+- [x] Added product-page copy structure template with SKU/claim evidence checks.
+- [x] Added manual acceptance run sheet for 15 scenarios; all statuses remain NOT RUN until actual execution.
+- [x] Added mainland Xianyu listing detail draft, explicitly gated on category and delivery eligibility.
+- [x] Added second batch of original Xiaohongshu educational post drafts; unpublished and requiring human review.
+- [x] Added customer-support macro library covering pre-sale, payment, delivery, installation, quality, privacy, and escalation.
+- [x] Added draft product release manifest; verification fields intentionally remain unverified.
+- [x] Added release gate checklist and platform automation boundaries.
+- [x] Expanded Pro Kit README with navigation and recommended buyer workflow.
+- [ ] Resolve the packaging/release method and validate actual delivered files; manifest is not a ZIP/archive.
+- [ ] Clarify the Pro Kit license terms before charging; do not imply the public MIT core is exclusive.
+- [ ] Run actual target-client installation and manual QA; no test is marked PASS without evidence.
