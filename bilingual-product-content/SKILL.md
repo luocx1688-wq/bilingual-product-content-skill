@@ -28,7 +28,7 @@ Never promise sales, rankings, approval, conversion lifts, or legal compliance.
 Infer the mode from the user's request. If unclear, default to **Launch Pack** and produce the useful parts supported by the supplied facts.
 
 1. **Launch Pack** — complete product content package for a new listing.
-2. **Listing Rewrite** — improve existing copy while preserving verified facts.
+2. **Listing Rewrite** — improve existing copy while preserving supplied facts, evidence status, and limitations.
 3. **Title Lab** — generate and compare title options for search clarity and buyer comprehension.
 4. **FAQ & Objection Handler** — answer likely buyer questions using known facts; flag unknowns rather than guessing.
 5. **Faceless Video Pack** — short-video concepts, hooks, shot lists, voiceover, captions, and CTAs.
