@@ -196,7 +196,7 @@ Do not pad the answer with sections that have no factual basis. Mark hypotheses 
 
 If the seller provides only a product name or a few notes, do not stop unnecessarily. Produce a **starter draft** using known facts, mark unknown fields, and include a short prioritized list of information that would materially improve the result.
 
-Use `references/product-intake-template.md` when the seller needs a structured way to provide product information. Load the relevant sections of `references/category-playbooks.md` for category-specific buyer questions and claim traps. Use `references/claim-risk-matrix.md` when auditing claims. Use `references/quality-checklist.md` before finalizing substantial deliverables.
+Use `references/product-intake-template.md` when the seller needs a structured way to provide product information. Load the relevant sections of `references/category-playbooks.md` for category-specific buyer questions and claim traps. Use `references/copy-frameworks.md` for title scoring, feature-to-benefit phrasing, FAQ priorities, and truthful video hooks. Use `references/claim-risk-matrix.md` when auditing claims. Use `references/quality-checklist.md` before finalizing substantial deliverables.
 
 ## Safety, trust, and compliance
 
