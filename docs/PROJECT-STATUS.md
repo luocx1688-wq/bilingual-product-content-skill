@@ -139,5 +139,15 @@ The Pro Kit directory is an in-progress development asset set, not yet a finishe
 - [x] Added `pro-kit/scripts/validate_pro_kit.py` to check manifest JSON and file references, required buyer assets, README relative links, fictional-example sections, and the 15-item QA/run-sheet identifiers.
 - [x] Added `.github/workflows/validate-pro-kit.yml` to run the validator on Pro Kit changes.
 - [x] Documented the local validation command and its limits in the Pro Kit README.
-- [ ] Confirm the GitHub Actions run triggered by this commit completes successfully; do not mark the validator as passed until the run is inspected.
+- [x] GitHub Actions Pro Kit structural validation passed on commit `e2c5775077af22896686138720be91f7d935c527` (run `51777455314`); the validator step and job completed successfully.
 - [ ] This check is structural only; target-client runtime, manual QA, marketplace eligibility, and native delivery remain unverified.
+
+
+## Public MIT license boundary review (2026-12-25)
+- [x] Inspected the root LICENSE: it is a standard MIT grant with broad rights to use, copy, modify, distribute, sublicense, and sell covered software/documentation.
+- [x] Added `pro-kit/legal/PUBLIC-REPOSITORY-LICENSE-BOUNDARY.zh-CN.md` to prevent misleading exclusivity claims about files already published in this public repository.
+- [x] Updated the Pro commercial-use draft and README to warn that the public Pro Kit files may be covered by the root MIT license unless a valid, reviewed exclusion applies.
+- [x] Updated the manifest with the license-boundary notice and the successful structural-check result.
+- [ ] Obtain legal review of license scope before charging for any supposedly proprietary materials.
+- [ ] Do not sell the currently public Pro Kit files as exclusive or claim that buyers cannot redistribute them under applicable MIT permissions.
+- [ ] Build any future paid tier from independently authored, clearly licensed, separately delivered assets/services; no private paid repository has been created.
