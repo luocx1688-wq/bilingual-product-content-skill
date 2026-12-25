@@ -27,7 +27,7 @@ The score measures content completeness and quality. It is not a prediction of s
 
 ## Trust boundaries
 
-This Skill does not independently verify products, suppliers, certificates, test reports, or marketplace policies. It does not guarantee traffic, rankings, conversion, sales, or legal compliance. Missing information is marked—not invented. Human review is required before publication.
+This is an Agent Skill instruction package, not a standalone app; it does not include an AI model, API credits, or automatic marketplace publishing. It requires an Agent Skills-compatible client. It does not independently verify products, suppliers, certificates, test reports, or marketplace policies. It does not guarantee traffic, rankings, conversion, sales, or legal compliance. Missing information is marked—not invented. Human review is required before publication.
 
 ## Install
 
