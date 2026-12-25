@@ -21,6 +21,7 @@ Included files:
 - `examples/variant-safe-batch-example.md`
 - `examples/rewrite-health-and-review-walkthroughs.md`
 - `examples/rewrite-health-and-review-walkthroughs.md`
+- `references/installation-guide.md`
 - `references/product-intake-template.md`
 - `references/quality-checklist.md`
 - `references/category-playbooks.md`
