@@ -31,10 +31,11 @@
     "pro-kit/templates/defect-and-feedback-report.zh-CN.md",
     "pro-kit/examples/fictional-home-storage-case.zh-CN.md",
     "pro-kit/examples/fictional-apparel-case.zh-CN.md",
-    "pro-kit/examples/fictional-electronics-accessory-case.zh-CN.md"
+    "pro-kit/examples/fictional-electronics-accessory-case.zh-CN.md",
+    "pro-kit/legal/PUBLIC-REPOSITORY-LICENSE-BOUNDARY.zh-CN.md"
   ],
   "verification": {
-    "automated_structure_validation": "not_verified_for_this_release",
+    "automated_structure_validation": "PASS_REPOSITORY_STRUCTURE_ONLY",
     "target_client_installation": "NOT_RUN",
     "manual_acceptance": "NOT_RUN",
     "marketplace_category_eligibility": "NOT_VERIFIED",
@@ -47,6 +48,8 @@
     "Update included_paths and verification fields before any release.",
     "Commercial-use notes and support policies are drafts and must be reviewed and completed before sale.",
     "Buyer support contact and service commitments remain placeholders until a real support channel is configured.",
-    "Category demonstrations use fictional inputs only; they are training examples, not customer evidence or product claims."
+    "Category demonstrations use fictional inputs only; they are training examples, not customer evidence or product claims.",
+    "GitHub Actions Pro Kit structure validation passed on commit e2c5775077af22896686138720be91f7d935c527; this does not validate runtime behavior, licensing, or marketplace eligibility.",
+    "Current public repository contains a root MIT license; do not market already-published Pro Kit files as exclusive proprietary content without a reviewed license boundary."
   ]
 }
